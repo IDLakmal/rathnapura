@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>රාජ්‍ය ආයතන නිල වෙබ් අඩවිය - මුල් පිටුව</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        /* CSS for Image Integration */
+        .hero-banner {
+            /* මෙතැනට ඔබේ ප්‍රධාන බැනර් පිංතූරයේ ලිපිනය (URL) දමන්න */
+            background: linear-gradient(rgba(11, 44, 92, 0.8), rgba(11, 44, 92, 0.8)), url('https://via.placeholder.com/1920x800') no-repeat center center;
+            background-size: cover;
+            color: white;
+            padding: 100px 0;
+        }
+        .top-bar { background-color: #081d3e; color: #fff; font-size: 0.9rem; }
+        .gov-header { background-color: #0b2c5c; }
+        .service-card:hover { transform: translateY(-5px); transition: 0.3s; }
+        
+        /* Ensures images inside cards fit well */
+        .service-card img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover; /* Keeps aspect ratio */
+            border-radius: 50%; /* Optional: Makes icons circular */
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar (Unchanged) -->
+    <div class="top-bar py-1">
+        <div class="container d-flex justify-content-between align-items-center">
+            <span><i class="bi bi-telephone-fill me-1"></i> ක්ෂණික ඇමතුම්: 1919 | කාර්යාලය: 011-2345678</span>
+            <div>
+                <a href="#" class="text-white text-decoration-none me-2">සිංහල</a> | 
+                <a href="#" class="text-white text-decoration-none mx-2">தமிழ்</a> | 
+                <a href="#" class="text-white text-decoration-none ms-2">English</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation with LOGO IMAGE -->
+    <nav class="navbar navbar-expand-lg navbar-dark gov-header sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <!-- *** LOGO IMAGE HERE *** -->
+                <!-- <img src="images/gov-logo.png" alt="Logo" width="50" height="50" class="d-inline-block align-text-top me-2"> -->
+                <i class="bi bi-building fs-2 me-2 text-warning"></i> <!-- Fallback icon -->
+                <div>
+                    <strong class="d-block">රත්නපුර කලාප අධ්‍යාපන කාර්යාලය</strong>
+                    <small style="font-size: 0.75rem;">ශ්‍රී ලංකා ප්‍රජාතාන්ත්‍රික සමාජවාදී ජනරජය</small>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">මුල් පිටුව</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">සේවාවන්</a></li>
+                    <li class="nav-item"><a class="nav-link" href="downloads.html">භාගත කිරීම්</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">සම්බන්ධ වන්න</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner with BACKGROUND IMAGE -->
+    <section class="hero-banner text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold mb-3">කාර්යක්ෂම හා සුහදශීලී රාජ්‍ය සේවයක්</h1>
+            <p class="lead mb-4">මහජනතාවට අවශ්‍ය සියලුම රාජ්‍ය සේවාවන් සහ තොරතුරු එකම තැනකින් ලබාගන්න.</p>
+            <a href="services.html" class="btn btn-warning btn-lg me-2 fw-bold"><i class="bi bi-grid-fill me-1"></i> සේවාවන් බලන්න</a>
+        </div>
+    </section>
+
+    <!-- Public Services Section with ICON IMAGES -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-navy">ප්‍රධාන මහජන සේවාවන්</h2>
+                <p class="text-muted">ආයතනයෙන් ඉටුකර ගත හැකි ප්‍රධාන කාර්යයන්</p>
+            </div>
+            <div class="row g-4">
+                
+                <!-- Service 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm service-card text-center p-4">
+                        <div class="card-body">
+                            <!-- *** ICON IMAGE HERE *** -->
+                            <img src="https://via.placeholder.com/150/007bff/ffffff?text=Cert" alt="Birth Certificate Icon">
+                            <h5 class="card-title fw-bold">උප්පැන්න / මරණ සහතික</h5>
+                            <p class="card-text text-muted small">පිටපත් ලබාගැනීම සහ ලියාපදිංචි කිරීමේ තොරතුරු.</p>
+                            <a href="services.html" class="btn btn-sm btn-outline-primary">තවදුරටත්</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm service-card text-center p-4">
+                        <div class="card-body">
+                            <!-- *** ICON IMAGE HERE *** -->
+                            <img src="https://via.placeholder.com/150/28a745/ffffff?text=Land" alt="Land Records Icon">
+                            <h5 class="card-title fw-bold">ඉඩම් නිරවුල් කිරීම්</h5>
+                            <p class="card-text text-muted small">රජයේ ඉඩම් බලපත්‍ර, ඔප්පු සහ ඉඩම් ගැටලු නිරවුල් කිරීමේ සේවා.</p>
+                            <a href="services.html" class="btn btn-sm btn-outline-success">තවදුරටත්</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm service-card text-center p-4">
+                        <div class="card-body">
+                            <!-- *** ICON IMAGE HERE *** -->
+                            <img src="https://via.placeholder.com/150/ffc107/ffffff?text=Welf" alt="Welfare Icon">
+                            <h5 class="card-title fw-bold">සමාජ සුබසාධන</h5>
+                            <p class="card-text text-muted small">අස්වැසුම, වැඩිහිටි දීමනා සහ ආබාධිත දීමනා සඳහා වන තොරතුරු.</p>
+                            <a href="services.html" class="btn btn-sm btn-outline-warning">තවදුරටත්</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Unchanged) -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container text-center">
+             <p class="small text-muted">&copy; 2026 රාජ්‍ය ආයතන නාමය. සියලුම හිමිකම් ඇවිරිණි.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
